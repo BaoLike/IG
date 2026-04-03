@@ -15,11 +15,11 @@ public class Comment {
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
     private Long id;
-    @Column(name = "user_id")
-    private String userId;
+    @Column(name = "user_name")
+    private String userName;
     private String comment;
     @Column(name = "create_at")
-    private LocalDateTime createAt;
+    private LocalDateTime commentAt;
     @ManyToOne
     private Post post;
 }

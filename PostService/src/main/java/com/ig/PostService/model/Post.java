@@ -17,14 +17,15 @@ import java.util.List;
 @Getter
 public class Post {
     @Id
-    @GeneratedValue(strategy = GenerationType.AUTO)
-    private Long id;
+    private String id;
     @Column(name = "user_id")
     private String userId;
     private String description;
     private Long liked;
     @Column(name = "create_at")
     private LocalDateTime createAt;
+    @Column(name = "url_media")
+    private String urlMedia;
     @OneToMany(mappedBy = "post")
     private List<Comment> commentList;
 }
