@@ -17,6 +17,16 @@ public class UserStories {
     @Id
     @Field("user_id")
     private String userId;
+
     @Field("list_stories")
     private List<Story> listStories;
+
+    @Field("first_name")
+    private String firstName;
+
+    @Field("last_name")
+    private String lastName;
+
+    @Field("avatar")
+    private String avatar;
 }

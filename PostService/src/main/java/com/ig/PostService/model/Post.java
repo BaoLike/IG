@@ -20,6 +20,14 @@ public class Post {
     private String id;
     @Column(name = "user_id")
     private String userId;
+    @Column(name = "first_name")
+    private String firstName;
+    @Column(name ="avatar_url")
+    private String avatarUrl;
+    @Column(name = "last_name")
+    private String lastName;
+    @Column(name = "user_name")
+    private String userName;
     private String description;
     private Long liked;
     @Column(name = "create_at")

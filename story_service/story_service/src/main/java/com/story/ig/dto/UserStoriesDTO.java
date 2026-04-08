@@ -13,5 +13,8 @@ import java.util.List;
 @Setter
 public class UserStoriesDTO {
     private String userId;
+    private String firstName;
+    private String lastName;
+    private String avatar;
     private List<StoryDTO> stories;
 }
